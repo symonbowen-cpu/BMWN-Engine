@@ -1,9 +1,9 @@
 {
-  "postCount": 160,
-  "pillarIndex": 13,
+  "postCount": 161,
+  "pillarIndex": 0,
   "topicIndexes": {
     "local_seo_tip": 25,
-    "stat": 24,
+    "stat": 25,
     "myth": 17,
     "showcase": 25,
     "quick_win": 16,
@@ -12,7 +12,6 @@
   },
   "lastPosted": null,
   "history": [
-    "[local_seo_tip] Google punishes slow sites before you notice | Slow sites lose rankings quietly.",
     "[referral_program] Get paid just for knowing people | Connections pay better than most side gigs. You already know someone whose business has no website. Send them your link. That's the whole job. Grab yours free at buildmywebnow.com/affiliate — link in bio.",
     "[stat] of small businesses still have no website at all | Nearly 1 in 4 small businesses have no website.",
     "[local_seo_tip] Three Things Google Checks Before Showing Your Business | Consistency wins the map pack.",
@@ -27,6 +26,7 @@
     "[showcase] Booked chairs start with a site they can tap | Followers don't pay. Bookings do.",
     "[every_business] A real website turns your hustle into a business. | Hobbyists have social pages. Business owners have websites.",
     "[local_seo_tip] Silence on reviews is costing you rankings | Leaving reviews unanswered is a ranking mistake.",
-    "[referral_program] Make the intro. We close it. You collect. | You don't pitch. You don't sell. You just say 'hey, these guys build websites.'"
+    "[referral_program] Make the intro. We close it. You collect. | You don't pitch. You don't sell. You just say 'hey, these guys build websites.'",
+    "[stat] of local searches end in a visit or call today | 76% of local searches turn into a visit or call the same day."
   ]
 }
