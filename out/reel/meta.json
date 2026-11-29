@@ -1,16 +1,16 @@
 {
-  "caption": "One page for all your services is costing you customers.\n\nGoogle needs focused pages to rank you for specific searches in the High Desert.\n\nSplit your services. Own your city.\n\nDM us SITE and we will build it right.\n\n#LocalSEO #HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #VeteranOwned #InlandEmpire #ShopLocal #SupportLocal #SEOtips",
-  "pillar": "local_seo_tip",
-  "topic": "Why one page per service beats one page listing everything",
-  "duration_s": 23.9,
+  "caption": "76% of local searches are happening on mobile devices.\nIf your site is not built for a phone screen, you are losing High Desert customers daily.\nWe build fast, mobile-ready websites for small businesses right here in the High Desert.\nLink in bio to get started.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #LocalSEO #SmallBusinessOwner #WebsiteDesign #VeteranOwned #InlandEmpire #ShopLocal #MobileFirst #LocalSearch",
+  "pillar": "stat",
+  "topic": "Mobile share of local searches",
+  "duration_s": 22.2,
   "script": {
-    "hook": "One page for everything is killing your SEO.",
+    "hook": "76% of local searches happen on mobile.",
     "beats": [
-      "Google ranks pages, not websites. One service per page tells Google exactly what you do.",
-      "A plumber in Hesperia needs a Hesperia plumbing page, not a general services page.",
-      "Split your services into separate pages and watch your local search rankings climb."
+      "That means customers are searching for your business from their phones right now.",
+      "If your site loads slow or looks broken on mobile, they leave fast.",
+      "A bad mobile experience does not just lose clicks. It loses customers."
     ],
-    "cta": "DM us SITE to get started.",
-    "caption": "One page for all your services is costing you customers.\n\nGoogle needs focused pages to rank you for specific searches in the High Desert.\n\nSplit your services. Own your city.\n\nDM us SITE and we will build it right.\n\n#LocalSEO #HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #VeteranOwned #InlandEmpire #ShopLocal #SupportLocal #SEOtips"
+    "cta": "DM us SITE. We fix that.",
+    "caption": "76% of local searches are happening on mobile devices.\nIf your site is not built for a phone screen, you are losing High Desert customers daily.\nWe build fast, mobile-ready websites for small businesses right here in the High Desert.\nLink in bio to get started.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #LocalSEO #SmallBusinessOwner #WebsiteDesign #VeteranOwned #InlandEmpire #ShopLocal #MobileFirst #LocalSearch"
   }
 }
