@@ -1,16 +1,16 @@
 {
-  "caption": "Your reviews are hiding free SEO power.\n\nAsk customers to name your city when they leave a review.\nGoogle pays attention and so do locals searching right now.\nWant a website built to turn that traffic into calls? Link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #LocalSEO #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #VeteranOwned #InlandEmpire #ShopLocal #GoogleReviews",
-  "pillar": "local_seo_tip",
-  "topic": "How customer reviews mentioning your city help you rank",
+  "caption": "53% of people won't wait 3 seconds for your site to load.\nThat's not a bounce rate. That's money walking out the door.\nWe build fast, clean websites for High Desert small businesses.\nDM us SITE or hit the link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #WebsiteDesign #SmallBusinessOwner #LocalSEO #VeteranOwned #InlandEmpire #ShopLocal #PageSpeed #SiteSpeed",
+  "pillar": "stat",
+  "topic": "How fast visitors leave a slow-loading site",
   "duration_s": 21.2,
   "script": {
-    "hook": "Your reviews are hiding free SEO power.",
+    "hook": "Slow website? They're already gone.",
     "beats": [
-      "Ask customers to mention Victorville, Hesperia, or Apple Valley in their review.",
-      "Google reads those city names and connects your business to local searches.",
-      "More specific reviews means more neighbors finding you before your competitor."
+      "53% of visitors leave if a page takes over 3 seconds to load.",
+      "Most small business sites in the High Desert load way too slow.",
+      "Every lost visitor is a lost sale you never even knew about."
     ],
-    "cta": "DM us SITE to get found.",
-    "caption": "Your reviews are hiding free SEO power.\n\nAsk customers to name your city when they leave a review.\nGoogle pays attention and so do locals searching right now.\nWant a website built to turn that traffic into calls? Link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #LocalSEO #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #VeteranOwned #InlandEmpire #ShopLocal #GoogleReviews"
+    "cta": "DM us SITE. We fix that.",
+    "caption": "53% of people won't wait 3 seconds for your site to load.\nThat's not a bounce rate. That's money walking out the door.\nWe build fast, clean websites for High Desert small businesses.\nDM us SITE or hit the link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #WebsiteDesign #SmallBusinessOwner #LocalSEO #VeteranOwned #InlandEmpire #ShopLocal #PageSpeed #SiteSpeed"
   }
 }
