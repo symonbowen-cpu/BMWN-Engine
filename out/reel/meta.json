@@ -1,16 +1,16 @@
 {
-  "caption": "53% of people won't wait 3 seconds for your site to load.\nThat's not a bounce rate. That's money walking out the door.\nWe build fast, clean websites for High Desert small businesses.\nDM us SITE or hit the link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #WebsiteDesign #SmallBusinessOwner #LocalSEO #VeteranOwned #InlandEmpire #ShopLocal #PageSpeed #SiteSpeed",
-  "pillar": "stat",
-  "topic": "How fast visitors leave a slow-loading site",
-  "duration_s": 21.2,
+  "caption": "Think small towns don't search online? They do. Every single day.\nYour competitor already has a website. Do you?\nWe build sites for High Desert small businesses that actually get found.\nLink in bio to get started.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #LocalSEO #WebDesign #SmallBusinessOwner #VeteranOwned #InlandEmpire #ShopLocal #WebsiteDesign #MythBusted",
+  "pillar": "myth",
+  "topic": "Myth: 'Nobody in a small town searches online'",
+  "duration_s": 20.9,
   "script": {
-    "hook": "Slow website? They're already gone.",
+    "hook": "Small town means nobody searches online?",
     "beats": [
-      "53% of visitors leave if a page takes over 3 seconds to load.",
-      "Most small business sites in the High Desert load way too slow.",
-      "Every lost visitor is a lost sale you never even knew about."
+      "People in Victorville Google businesses before they ever leave the house.",
+      "No website means they find your competitor instead of you. Every time.",
+      "High Desert customers are online. The question is whether you show up."
     ],
-    "cta": "DM us SITE. We fix that.",
-    "caption": "53% of people won't wait 3 seconds for your site to load.\nThat's not a bounce rate. That's money walking out the door.\nWe build fast, clean websites for High Desert small businesses.\nDM us SITE or hit the link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #WebsiteDesign #SmallBusinessOwner #LocalSEO #VeteranOwned #InlandEmpire #ShopLocal #PageSpeed #SiteSpeed"
+    "cta": "DM us SITE to get found.",
+    "caption": "Think small towns don't search online? They do. Every single day.\nYour competitor already has a website. Do you?\nWe build sites for High Desert small businesses that actually get found.\nLink in bio to get started.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #LocalSEO #WebDesign #SmallBusinessOwner #VeteranOwned #InlandEmpire #ShopLocal #WebsiteDesign #MythBusted"
   }
 }
