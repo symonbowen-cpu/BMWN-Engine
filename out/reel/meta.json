@@ -1,16 +1,16 @@
 {
-  "caption": "A slow website is a hidden Google penalty.\nIf your pages drag, your ranking drops and customers leave.\nSpeed is a free SEO win most local businesses ignore.\nDM us SITE and we will check your site today.\n\n#LocalSEO #HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #VeteranOwned #InlandEmpire #ShopLocal #SiteSpeed #GoogleRanking",
-  "pillar": "local_seo_tip",
-  "topic": "Why a slow website quietly kills your Google ranking",
-  "duration_s": 23.6,
+  "caption": "Nearly 1 in 3 small businesses still has no website.\n\nIf you're one of them, you're invisible to customers searching right now.\n\nWe build clean, fast websites for High Desert small businesses.\n\nReady to get found? Link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #SmallBusinessOwner #LocalSEO #VeteranOwned #InlandEmpire #WebsiteDesign #ShopLocal #NoWebsiteNoCustomers",
+  "pillar": "stat",
+  "topic": "Share of small businesses that still have no website",
+  "duration_s": 21.9,
   "script": {
-    "hook": "Your slow website is hiding from Google.",
+    "hook": "Nearly 1 in 3 small businesses has no website.",
     "beats": [
-      "Google ranks fast sites higher. A slow site gets buried before anyone finds you.",
-      "Most High Desert shoppers leave a page that takes more than three seconds to load.",
-      "Fix your site speed and your ranking climbs. It is that simple."
+      "That stat comes from surveys of U.S. small businesses over the last few years.",
+      "No website means no Google presence, no credibility, no after-hours leads.",
+      "In the High Desert, that gap is your competitor's biggest mistake."
     ],
-    "cta": "DM us SITE for a free check.",
-    "caption": "A slow website is a hidden Google penalty.\nIf your pages drag, your ranking drops and customers leave.\nSpeed is a free SEO win most local businesses ignore.\nDM us SITE and we will check your site today.\n\n#LocalSEO #HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #VeteranOwned #InlandEmpire #ShopLocal #SiteSpeed #GoogleRanking"
+    "cta": "Get yours. Link in bio.",
+    "caption": "Nearly 1 in 3 small businesses still has no website.\n\nIf you're one of them, you're invisible to customers searching right now.\n\nWe build clean, fast websites for High Desert small businesses.\n\nReady to get found? Link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #SmallBusinessOwner #LocalSEO #VeteranOwned #InlandEmpire #WebsiteDesign #ShopLocal #NoWebsiteNoCustomers"
   }
 }
