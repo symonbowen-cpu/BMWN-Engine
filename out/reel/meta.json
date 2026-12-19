@@ -1,16 +1,16 @@
 {
-  "caption": "These are the actual numbers.\n\nRefer someone who needs a website and earn $250 or $450 when they sign up.\nFree to join. Takes 20 seconds.\nGet your link at buildmywebnow.com/affiliate or tap the link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SideHustle #ReferralProgram #PassiveIncome #SmallBusiness #WebDesign #ShopLocal #VeteranOwned #InlandEmpire #RealNumbers",
-  "pillar": "referral_program",
-  "topic": "Real numbers: a Standard site referral pays $250, a Pro pays $450",
-  "duration_s": 18.5,
+  "caption": "Google decides who shows up in the map pack before anyone searches your name.\n\nRelevance, distance, and prominence \u2014 all three have to work together.\n\nMost High Desert businesses are missing at least one.\n\nWant to know which one is hurting you? DM us SITE.\n\n#HighDesert #Victorville #Hesperia #AppleValley #LocalSEO #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #VeteranOwned #InlandEmpire #GoogleMaps",
+  "pillar": "local_seo_tip",
+  "topic": "What Google looks for before showing you in the map pack",
+  "duration_s": 19.5,
   "script": {
-    "hook": "Refer a friend. Walk away with $450.",
+    "hook": "Google checks 3 things before showing you.",
     "beats": [
-      "Standard site referral pays you $250. Pro site pays $450.",
-      "No selling. No experience needed. Just share your link.",
-      "Sign up free in 20 seconds at buildmywebnow.com/affiliate."
+      "Relevance: your business info must match exactly what people search.",
+      "Distance: Google favors the closest business to the person searching.",
+      "Prominence: reviews, backlinks, and your website all boost your rank."
     ],
-    "cta": "Grab your link. Link in bio.",
-    "caption": "These are the actual numbers.\n\nRefer someone who needs a website and earn $250 or $450 when they sign up.\nFree to join. Takes 20 seconds.\nGet your link at buildmywebnow.com/affiliate or tap the link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SideHustle #ReferralProgram #PassiveIncome #SmallBusiness #WebDesign #ShopLocal #VeteranOwned #InlandEmpire #RealNumbers"
+    "cta": "DM us SITE to get found.",
+    "caption": "Google decides who shows up in the map pack before anyone searches your name.\n\nRelevance, distance, and prominence \u2014 all three have to work together.\n\nMost High Desert businesses are missing at least one.\n\nWant to know which one is hurting you? DM us SITE.\n\n#HighDesert #Victorville #Hesperia #AppleValley #LocalSEO #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #VeteranOwned #InlandEmpire #GoogleMaps"
   }
 }
