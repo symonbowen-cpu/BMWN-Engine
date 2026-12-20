@@ -1,16 +1,16 @@
 {
-  "caption": "Google decides who shows up in the map pack before anyone searches your name.\n\nRelevance, distance, and prominence \u2014 all three have to work together.\n\nMost High Desert businesses are missing at least one.\n\nWant to know which one is hurting you? DM us SITE.\n\n#HighDesert #Victorville #Hesperia #AppleValley #LocalSEO #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #VeteranOwned #InlandEmpire #GoogleMaps",
-  "pillar": "local_seo_tip",
-  "topic": "What Google looks for before showing you in the map pack",
-  "duration_s": 19.5,
+  "caption": "Your Google Business Profile is only half the battle.\n\nNo website link attached? You're handing customers to your competition.\n\nWe build websites for High Desert small businesses that make your whole profile work harder.\n\nDM us SITE and let's talk.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #LocalSEO #SmallBusinessOwner #VeteranOwned #InlandEmpire #WebsiteDesign #GoogleBusiness",
+  "pillar": "stat",
+  "topic": "How often a Google Business Profile with a website link gets more clicks",
+  "duration_s": 23.6,
   "script": {
-    "hook": "Google checks 3 things before showing you.",
+    "hook": "No website link? Google buries you.",
     "beats": [
-      "Relevance: your business info must match exactly what people search.",
-      "Distance: Google favors the closest business to the person searching.",
-      "Prominence: reviews, backlinks, and your website all boost your rank."
+      "Google Business Profiles with a website link get significantly more clicks than those without.",
+      "Customers click that link to decide if they trust you before they ever call.",
+      "No website means no link. No link means fewer clicks. Fewer clicks means lost jobs."
     ],
-    "cta": "DM us SITE to get found.",
-    "caption": "Google decides who shows up in the map pack before anyone searches your name.\n\nRelevance, distance, and prominence \u2014 all three have to work together.\n\nMost High Desert businesses are missing at least one.\n\nWant to know which one is hurting you? DM us SITE.\n\n#HighDesert #Victorville #Hesperia #AppleValley #LocalSEO #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #VeteranOwned #InlandEmpire #GoogleMaps"
+    "cta": "DM us SITE to get started.",
+    "caption": "Your Google Business Profile is only half the battle.\n\nNo website link attached? You're handing customers to your competition.\n\nWe build websites for High Desert small businesses that make your whole profile work harder.\n\nDM us SITE and let's talk.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #LocalSEO #SmallBusinessOwner #VeteranOwned #InlandEmpire #WebsiteDesign #GoogleBusiness"
   }
 }
