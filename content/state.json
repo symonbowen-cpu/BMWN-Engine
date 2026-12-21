@@ -1,10 +1,10 @@
 {
-  "postCount": 179,
-  "pillarIndex": 4,
+  "postCount": 180,
+  "pillarIndex": 5,
   "topicIndexes": {
     "local_seo_tip": 28,
     "stat": 28,
-    "myth": 18,
+    "myth": 19,
     "showcase": 28,
     "quick_win": 17,
     "referral_program": 40,
@@ -12,7 +12,6 @@
   },
   "lastPosted": null,
   "history": [
-    "[stat] of shoppers judge credibility by your website | Outdated website? Customers are already walking away.",
     "[showcase] When the AC dies, your site gets the call | Midnight in August. AC stops. They grab their phone and search.",
     "[myth] Free tools cost you time, trust, and customers | Free website builders aren't actually free.",
     "[referral_program] Standard pays $250. Pro pays $450. Your call. | Let's talk actual dollar amounts.",
@@ -27,6 +26,7 @@
     "[local_seo_tip] More Photos Mean More Calls. Here's Why. | Blurry storefront photo from 2019 is hurting your ranking.",
     "[referral_program] Every no-website account you follow owes you | Scroll your following list right now.",
     "[stat] of people research local businesses online first | Nearly every customer Googles you before they show up.",
-    "[showcase] Menus that load clean and drive orders | Blurry menu photos cost you orders every single day."
+    "[showcase] Menus that load clean and drive orders | Blurry menu photos cost you orders every single day.",
+    "[myth] Word-of-mouth ends the second they Google you | Word-of-mouth got you here. It won't keep you here."
   ]
 }
