@@ -1,16 +1,16 @@
 {
-  "caption": "Your Google Business Profile is only half the battle.\n\nNo website link attached? You're handing customers to your competition.\n\nWe build websites for High Desert small businesses that make your whole profile work harder.\n\nDM us SITE and let's talk.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #LocalSEO #SmallBusinessOwner #VeteranOwned #InlandEmpire #WebsiteDesign #GoogleBusiness",
-  "pillar": "stat",
-  "topic": "How often a Google Business Profile with a website link gets more clicks",
-  "duration_s": 23.6,
+  "caption": "Yelp is rented space. Your website is owned ground.\n\nThey control your visibility there. You control nothing.\n\nStop building on someone else's platform.\n\nLink in bio to see what we build for High Desert businesses.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #LocalSEO #VeteranOwned #InlandEmpire #ShopLocal #OwnYourPresence",
+  "pillar": "myth",
+  "topic": "Myth: 'Yelp has me covered'",
+  "duration_s": 21.6,
   "script": {
-    "hook": "No website link? Google buries you.",
+    "hook": "Yelp does not own your business.",
     "beats": [
-      "Google Business Profiles with a website link get significantly more clicks than those without.",
-      "Customers click that link to decide if they trust you before they ever call.",
-      "No website means no link. No link means fewer clicks. Fewer clicks means lost jobs."
+      "Yelp can change rules, raise prices, or bury your listing overnight.",
+      "A website is yours. No landlord. No algorithm holding your customers hostage.",
+      "Local buyers Google you first. If there is no site, there is no trust."
     ],
     "cta": "DM us SITE to get started.",
-    "caption": "Your Google Business Profile is only half the battle.\n\nNo website link attached? You're handing customers to your competition.\n\nWe build websites for High Desert small businesses that make your whole profile work harder.\n\nDM us SITE and let's talk.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #LocalSEO #SmallBusinessOwner #VeteranOwned #InlandEmpire #WebsiteDesign #GoogleBusiness"
+    "caption": "Yelp is rented space. Your website is owned ground.\n\nThey control your visibility there. You control nothing.\n\nStop building on someone else's platform.\n\nLink in bio to see what we build for High Desert businesses.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #SmallBusinessOwner #WebDesign #WebsiteDesign #LocalSEO #VeteranOwned #InlandEmpire #ShopLocal #OwnYourPresence"
   }
 }
