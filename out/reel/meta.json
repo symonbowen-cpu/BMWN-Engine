@@ -1,16 +1,16 @@
 {
-  "caption": "No business is too small to get Googled.\nIf you do not have a website, you are invisible to customers ready to buy.\nWe build professional websites for High Desert small businesses.\nDM us SITE or hit the link in bio to get started.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #LocalSEO #SmallBusinessOwner #ShopLocal #SupportLocal #WebsiteDesign #VeteranOwned #GetFound",
-  "pillar": "every_business",
-  "topic": "No business is too small to get Googled",
-  "duration_s": 18.5,
+  "caption": "It costs you nothing and takes 20 seconds to sign up.\nYou get a personal link. You share it. You get paid up to $450.\nNo experience needed. No monthly fees. Just a connection and a conversation.\nGet your free referral link at buildmywebnow.com/affiliate or link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #Barstow #SmallBusiness #ReferralProgram #PassiveIncome #SideHustle #WebDesign #ShopLocal #VeteranOwned #InlandEmpire #SupportLocal",
+  "pillar": "referral_program",
+  "topic": "It costs nothing to join and takes 20 seconds to get your personal link",
+  "duration_s": 20.9,
   "script": {
-    "hook": "Someone just Googled your business.",
+    "hook": "Free to join. Takes 20 seconds.",
     "beats": [
-      "What did they find? Nothing? That is a lost customer.",
-      "Every business gets searched. Not every business gets found.",
-      "A professional website makes sure you show up and look legit."
+      "Go to buildmywebnow.com/affiliate and grab your personal referral link.",
+      "Share it with any business owner who still does not have a website.",
+      "When they sign up, you earn up to $450. No catch, no cost."
     ],
-    "cta": "Get found. Link in bio.",
-    "caption": "No business is too small to get Googled.\nIf you do not have a website, you are invisible to customers ready to buy.\nWe build professional websites for High Desert small businesses.\nDM us SITE or hit the link in bio to get started.\n\n#HighDesert #Victorville #Hesperia #AppleValley #SmallBusiness #WebDesign #LocalSEO #SmallBusinessOwner #ShopLocal #SupportLocal #WebsiteDesign #VeteranOwned #GetFound"
+    "cta": "Grab your free link in bio.",
+    "caption": "It costs you nothing and takes 20 seconds to sign up.\nYou get a personal link. You share it. You get paid up to $450.\nNo experience needed. No monthly fees. Just a connection and a conversation.\nGet your free referral link at buildmywebnow.com/affiliate or link in bio.\n\n#HighDesert #Victorville #Hesperia #AppleValley #Barstow #SmallBusiness #ReferralProgram #PassiveIncome #SideHustle #WebDesign #ShopLocal #VeteranOwned #InlandEmpire #SupportLocal"
   }
 }
