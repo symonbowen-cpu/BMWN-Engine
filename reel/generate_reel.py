@@ -50,7 +50,7 @@ def write_script(cfg, pillar, topic):
                 "Claim your free Google Business Profile. Photos, hours, reviews.",
             ],
             "cta": "Follow for one free tool every day.",
-            "caption": "The free 10-minute fix that wins customers.\n\nGoogle your business right now. If the hours are wrong or there are no photos, you're handing customers to the shop next door.\n\nFollow for a free tool every day.\n\n#HighDesert #SmallBusiness #Victorville #LocalSEO #WebDesign #ShopLocal",
+            "caption": "The free 10-minute fix that wins customers.\n\nGoogle your business right now. If the hours are wrong or there are no photos, you're handing customers to the shop next door.\n\nFollow for a free tool every day.\n\n#SoCal #SmallBusiness #Victorville #LocalSEO #WebDesign #ShopLocal",
         }
 
     brand = cfg["brand"]

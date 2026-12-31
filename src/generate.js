@@ -37,7 +37,7 @@ const SCHEMAS = {
   showcase: `{"category": "plural business type, uppercase feel, 1-2 words", "headline": "max 9 words about the outcome", "mock_url": "example url like victorvillebarber.com", "mock_title": "3-5 word fake business headline", "mock_sub": "one line of what the site offers, max 90 chars", "mock_cta": "2-3 word button label", "caption": "...", "hashtags": ["..."], "alt_text": "..."}`,
   checklist: `{"eyebrow": "2-4 word category label, uppercase feel", "headline": "max 8 words, punchy", "check1": "first checklist item, max 9 words", "check2": "second checklist item, max 9 words", "check3": "third checklist item, max 9 words", "caption": "...", "hashtags": ["..."], "alt_text": "..."}`,
   bigsay: `{"eyebrow": "2-4 word label, uppercase feel", "statement": "the bold quotable statement, max 12 words, no surrounding quote marks", "body": "one sentence backing it up with a concrete reason, max 160 chars", "caption": "...", "hashtags": ["..."], "alt_text": "..."}`,
-  referral: `{"eyebrow": "2-4 word label, uppercase feel", "amount": "the money hook e.g. $120-$450 or $250 or 10% — max 9 chars", "headline": "max 10 words on what the amount is for", "step1": "step one, max 6 words", "step2": "step two, max 6 words", "step3": "step three, max 6 words", "caption": "...", "hashtags": ["..."], "alt_text": "..."}`,
+  referral: `{"eyebrow": "2-4 word label, uppercase feel", "amount": "the money hook e.g. $60-$250 or $120 or 10% — max 9 chars", "headline": "max 10 words on what the amount is for", "step1": "step one, max 6 words", "step2": "step two, max 6 words", "step3": "step three, max 6 words", "caption": "...", "hashtags": ["..."], "alt_text": "..."}`,
 };
 
 async function writeCopy(cfg, pillar, topic, recent) {
@@ -95,7 +95,7 @@ function cannedCopy(pillar) {
       headline: "Your page title is prime real estate.",
       body: "Put your city and your service in it. \u201CBarber in Victorville\u201D beats \u201CHome\u201D every single time someone searches.",
       caption: "Most local sites waste their most valuable line.\n\nYour page title is what Google reads first. \u201CHome\u201D tells it nothing. \u201CBarbershop in Victorville, CA\u201D tells it everything.\n\n10-second fix, real ranking impact.\n\nDM us \u201CSITE\u201D for a free look at yours.",
-      hashtags: ["#HighDesert", "#Victorville", "#SmallBusiness", "#LocalSEO", "#WebDesign", "#ShopLocal", "#Hesperia", "#AppleValley", "#VeteranOwned"],
+      hashtags: ["#SoCal", "#Victorville", "#SmallBusiness", "#LocalSEO", "#WebDesign", "#ShopLocal", "#Hesperia", "#AppleValley", "#VeteranOwned"],
       alt_text: "Dark desert-themed graphic with a web design tip about page titles above an orange dawn ridgeline.",
     },
     stat: {
@@ -104,7 +104,7 @@ function cannedCopy(pillar) {
       headline: "of people check a business online before visiting.",
       body: "If they can\u2019t find you, they found your competitor. Source: BrightLocal consumer survey.",
       caption: "Three out of four customers look you up before they walk in.\n\nNo website means that search ends somewhere else.\n\nWe build sites for High Desert businesses that show up and convert.\n\nLink in bio.",
-      hashtags: ["#SmallBusiness", "#HighDesert", "#LocalSEO", "#Victorville", "#ShopLocal", "#WebDesign", "#Barstow", "#Adelanto"],
+      hashtags: ["#SmallBusiness", "#SoCal", "#LocalSEO", "#Victorville", "#ShopLocal", "#WebDesign", "#Barstow", "#Adelanto"],
       alt_text: "Large orange 76% statistic on a dark desert background about customers searching online.",
     },
     myth: {
@@ -112,7 +112,7 @@ function cannedCopy(pillar) {
       fact: "Google barely shows Facebook pages.",
       body: "Local search results favor real websites with real addresses, hours, and service pages. A profile is not a presence.",
       caption: "\u201CI have a Facebook page, I\u2019m good.\u201D\n\nHere\u2019s the problem: when someone Googles \u201Cbarber near me,\u201D Facebook pages rarely make the map pack.\n\nA one-page website fixes that.\n\nDM us \u201CSITE\u201D to see what that looks like for your business.",
-      hashtags: ["#SmallBusinessOwner", "#HighDesert", "#Victorville", "#Hesperia", "#WebDesign", "#LocalSEO", "#SupportLocal"],
+      hashtags: ["#SmallBusinessOwner", "#SoCal", "#Victorville", "#Hesperia", "#WebDesign", "#LocalSEO", "#SupportLocal"],
       alt_text: "Myth versus fact graphic: a Facebook page is not the same as a website, on a dark desert background.",
     },
     showcase: {
@@ -123,7 +123,7 @@ function cannedCopy(pillar) {
       mock_sub: "Book online in 30 seconds. See prices, barbers, and openings.",
       mock_cta: "Book Now",
       caption: "Your Instagram gets the attention. Your website books the chair.\n\nWe build barbershop sites with booking, prices, and your best reviews front and center.\n\nBuilt for the High Desert. Live in days, not months.\n\nLink in bio.",
-      hashtags: ["#Barbershop", "#Victorville", "#HighDesert", "#SmallBusiness", "#WebDesign", "#ShopLocal", "#Hesperia"],
+      hashtags: ["#Barbershop", "#Victorville", "#SoCal", "#SmallBusiness", "#WebDesign", "#ShopLocal", "#Hesperia"],
       alt_text: "Showcase graphic of a barbershop website mockup in a browser frame on a dark desert background.",
     },
     checklist: {
@@ -133,7 +133,7 @@ function cannedCopy(pillar) {
       check2: "Ask 3 happy customers for reviews",
       check3: "Fix your hours everywhere online",
       caption: "No website yet? These three moves still put you ahead of half the businesses in town.\n\nAll free. All doable today.\n\nWhen you're ready for the real thing, we build it in days.\n\nLink in bio.",
-      hashtags: ["#SmallBusiness", "#HighDesert", "#LocalSEO", "#Victorville", "#ShopLocal", "#WebDesign", "#Hesperia"],
+      hashtags: ["#SmallBusiness", "#SoCal", "#LocalSEO", "#Victorville", "#ShopLocal", "#WebDesign", "#Hesperia"],
       alt_text: "Checklist graphic with three quick online-presence wins on a dark desert background.",
     },
     bigsay: {
@@ -141,19 +141,19 @@ function cannedCopy(pillar) {
       statement: "No business is too small to get Googled.",
       body: "Your customers search before they call. A professional website makes sure what they find says: this business is worth it.",
       caption: "One-person shop or fifty employees, the search box treats you the same.\n\nWhat shows up decides who gets the call.\n\nWe build professional sites for High Desert businesses of every size.\n\nLink in bio.",
-      hashtags: ["#SmallBusiness", "#HighDesert", "#Victorville", "#WebDesign", "#ShopLocal", "#SupportLocal"],
+      hashtags: ["#SmallBusiness", "#SoCal", "#Victorville", "#WebDesign", "#ShopLocal", "#SupportLocal"],
       alt_text: "Bold quote graphic reading no business is too small to get Googled, on a dark desert background.",
     },
     referral: {
       eyebrow: "REFERRAL PROGRAM",
-      amount: "$120-$450",
+      amount: "$60-$250",
       headline: "for every business you send our way.",
       step1: "Grab your free link",
       step2: "Share it with a business owner",
       step3: "Get 10% when they book",
       caption: "Know somebody whose business still has no website?\n\nThat introduction is worth real money. Share your personal link, and when they book a site with us, you get 10% of the sale.\n\nFree to join. 20 seconds to get your link.\n\nbuildmywebnow.com/affiliate or link in bio.",
-      hashtags: ["#SideHustle", "#ReferralProgram", "#HighDesert", "#Victorville", "#SmallBusiness", "#PassiveIncome", "#ShopLocal"],
-      alt_text: "Referral program graphic showing a 120 to 450 dollar payout and three steps to earn, on a dark desert background.",
+      hashtags: ["#SideHustle", "#ReferralProgram", "#SoCal", "#Victorville", "#SmallBusiness", "#PassiveIncome", "#ShopLocal"],
+      alt_text: "Referral program graphic showing a 60 to 250 dollar payout and three steps to earn, on a dark desert background.",
     },
   };
   return canned[pillar.template];
