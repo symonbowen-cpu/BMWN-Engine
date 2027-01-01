@@ -176,8 +176,36 @@ async function renderPNG(templateName, data, outPath) {
   }
 }
 
+// ---------- planned posts ----------
+// A post written ahead of time lives in content/planned/<date>.json ({"caption", "alt_text"})
+// with its picture beside it as <date>.png. On that date (Pacific time) it is used as is:
+// no Claude call, and the topic rotation stays where it was.
+function plannedPost(now = new Date()) {
+  const day = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Los_Angeles" }).format(now);
+  const dir = path.join(__dirname, "..", "content", "planned");
+  const json = path.join(dir, `${day}.json`);
+  const png = path.join(dir, `${day}.png`);
+  if (!fs.existsSync(json) || !fs.existsSync(png)) return null;
+  return { day, png, ...JSON.parse(fs.readFileSync(json, "utf8")) };
+}
+
 // ---------- main ----------
 (async () => {
+  const planned = plannedPost(process.env.PLAN_NOW ? new Date(process.env.PLAN_NOW) : new Date());
+  if (planned) {
+    fs.mkdirSync(PENDING, { recursive: true });
+    fs.copyFileSync(planned.png, path.join(PENDING, "post.png"));
+    saveJSON(path.join(PENDING, "post.json"), {
+      createdAt: new Date().toISOString(),
+      pillar: "planned",
+      topic: planned.day,
+      caption: planned.caption,
+      alt_text: planned.alt_text || "",
+    });
+    console.log(`Using the planned post for ${planned.day}\nCaption:\n${planned.caption}`);
+    return;
+  }
+
   const cfg = themes();
   const st = state();
   const { pillar, topic, tIdx, seqLen } = pickTopic(cfg, st);

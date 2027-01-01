@@ -24,9 +24,9 @@ const PENDING = path.join(__dirname, "..", "out", "pending");
             background: radial-gradient(ellipse at center,
               rgba(255,107,44,0.35) 0%, rgba(255,179,71,0.12) 45%, rgba(14,20,32,0) 72%); }
     .card { position:absolute; top:50%; left:50%; transform:translate(-50%,-50%);
-            width:1000px; height:1000px; border-radius:24px; overflow:hidden;
+            width:1000px; border-radius:24px; overflow:hidden;
             box-shadow: 0 40px 120px rgba(0,0,0,0.6); }
-    .card img { width:100%; height:100%; display:block; }
+    .card img { width:100%; height:auto; display:block; }
   </style></head><body>
     <div class="glow"></div>
     <div class="card"><img src="data:image/png;base64,${b64}"></div>
